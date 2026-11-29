@@ -6,8 +6,8 @@ main:
   # - title: "🍯News"
   # url: "/#-news"
 
-  # - title: "🍨CV"
-  #   url: "https://www.dropbox.com/scl/fi/t5omuokmn2hguq34yiohh/CV_2602.pdf?rlkey=zswk9f9gqyxrn1ihxjs0azetu&st=ypymnjj9&dl=0"
+  - title: "🍨CV"
+    url: "https://www.dropbox.com/scl/fi/d9czng9x6wmj8vqjmjbyb/CV_2611.pdf?rlkey=1fx4unucb51x2s1o381304q6j&st=5blpkrwr&dl=0"
 
   - title: "📖Education"
     url: "/#-education"
