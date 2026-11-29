@@ -33,6 +33,8 @@
 # 🍬 Academic Services
 
 ## Invited Talk
+- **Global South AI** D&I Activity, IJCAI-ECAI 2026 [[Website]](https://www.linkedin.com/company/global-south-ai/posts/)
+    - Beyond the 'Typical User': Accessibility, Aging, and Human Variability in AI (August,2026)
 - **Sino-German Frontiers of Science and Technology Symposium**, Alexander von Humboldt Foundation [[Website]](https://www.humboldt-foundation.de/vernetzen/sino-german-frontiers-of-science-and-technology-symposium-2026)
     - AI That Doesn’t Break: Resilient Multimodal Intelligence for Science and Society (April,2026)
 - **Brazilian-German Frontiers of Science and Technology Symposium**, Alexander von Humboldt Foundation [[Website]](https://www.humboldt-foundation.de/vernetzen/brazilian-german-frontiers-of-science-and-technology-symposium-2)
